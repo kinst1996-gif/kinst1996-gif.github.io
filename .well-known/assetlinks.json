@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.kinst1996gif.newsdesk",
+    "sha256_cert_fingerprints": ["79:8D:2F:F0:28:8F:DB:D1:A3:9A:F4:4B:53:CE:92:50:2E:A1:B5:01:1E:3B:F8:2D:37:F4:E1:1F:B5:2D:B5:B6"]
+  }
+}]
